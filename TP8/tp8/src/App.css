@@ -1,0 +1,7 @@
+.app { max-width: 600px; margin: 20px auto; font-family: sans-serif; }
+.carte { display: flex; justify-content: space-between; padding: 8px; border: 1px solid #ddd; margin: 6px 0; }
+.actions { display: flex; justify-content: space-between; margin-top: 16px; }
+.stepper { display: flex; gap: 10px; margin-bottom: 20px; }
+.stepper span { padding: 6px 10px; border-radius: 6px; background: #eee; }
+.stepper .active { background: #2563eb; color: #fff; }
+button { padding: 6px 12px; cursor: pointer; }
